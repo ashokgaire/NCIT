@@ -1,0 +1,4 @@
+# Packages for Lab_01_Explore_and_Build_an_Agent.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_lab1_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.

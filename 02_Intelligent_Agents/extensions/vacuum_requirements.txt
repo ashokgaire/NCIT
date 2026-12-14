@@ -1,0 +1,4 @@
+# Packages for Extension_Vacuum_Agents_90_Minutes.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r vacuum_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.

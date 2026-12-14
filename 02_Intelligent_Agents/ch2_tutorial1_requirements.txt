@@ -1,0 +1,4 @@
+# Packages for Tutorial_01_Intelligent_Agent_Design.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_tutorial1_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.

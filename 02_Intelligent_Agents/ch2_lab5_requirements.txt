@@ -1,0 +1,4 @@
+# Packages for Lab_05_Agent_Evaluation_and_Challenge.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_lab5_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.

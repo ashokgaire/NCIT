@@ -1,0 +1,4 @@
+# Packages for Lab_03_Five_Agent_Architectures.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_lab3_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.

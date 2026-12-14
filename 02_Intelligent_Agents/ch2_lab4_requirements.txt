@@ -1,0 +1,6 @@
+# Packages for Lab_04_Train_a_Learning_Agent.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_lab4_requirements.txt
+notebook
+gymnasium
+matplotlib
+numpy

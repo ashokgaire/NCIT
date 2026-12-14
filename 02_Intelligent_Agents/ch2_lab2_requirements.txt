@@ -1,0 +1,4 @@
+# Packages for Lab_02_Rationality_and_PEAS.ipynb on your own computer (not needed in Google Colab)
+# Install: python -m pip install -r ch2_lab2_requirements.txt
+notebook
+# No other packages: this lab uses only the Python standard library.
